@@ -82,7 +82,7 @@ jobs:
           uses: docker/login-action@v3
           with:
             registry: ghcr.io
-            username: ${{ github.actor }}
+            username: sivahema13
             password: ${{ secrets.GITHUB_TOKEN }}
 
         - name: Build and push Docker image
@@ -90,4 +90,4 @@ jobs:
           with:
             context: .
             push: true
-            tags: ghcr.io/${{ github.actor }}/solar-system:${{ github.sha }}
+            tags: ghcr.io/sivahema13/solar-system:${{ github.sha }}
