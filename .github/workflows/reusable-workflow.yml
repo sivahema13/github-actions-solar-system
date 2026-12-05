@@ -3,7 +3,7 @@ on:
   workflow_call:
     inputs:
       ingress-url:
-        description: Provide the Ingress URLG
+        description: Provide the Ingress URLGSPS
         required: true
         type: string
 jobs:
